@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+mlruns/
+*.mov
+*.mp4
+demo_video.*
+.DS_Store
+.vscode/
+.idea/
+.pytest_cache/
+.coverage
+*.log
+.ipynb_checkpoints/
